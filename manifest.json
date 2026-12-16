@@ -1,0 +1,13 @@
+12.16 9:00 PM
+{
+  "name": "CVSR College ERP - Mallam",
+  "short_name": "CVSR ERP",
+  "description": "C.V. Subba Reddy Junior College Mallam Academic and Administrative ERP Portal",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f4c5c",
+  "theme_color": "#0f4c5c",
+  "orientation": "portrait"
+}
+
